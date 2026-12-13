@@ -5763,3 +5763,12 @@ html:not([data-show-unfinished]) :is(
 html[data-show-unfinished] .event-soon {
   display: none !important;
 }
+
+/* Leadership photo: a square frame so the Lab sign and both people fit. */
+body.page-home #contact .image-slot-portrait .image-slot-frame:not(.preview-image) {
+  flex: none;
+  aspect-ratio: 1 / 1;
+}
+body.page-home #contact .image-slot-portrait .image-slot-frame img {
+  object-position: center 20%;
+}
