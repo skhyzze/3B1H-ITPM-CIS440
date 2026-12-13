@@ -20,7 +20,7 @@ const siteFiles = [
   "fonts/oxanium/Oxanium-Variable.ttf",
   "fonts/space-grotesk/space-grotesk-latin.woff2",
   "fonts/space-grotesk/SpaceGrotesk-Variable.ttf",
-  "images_icons/AAI-Logo-Black-Animated-Match.png",
+  "images_icons/Genaius-Logo.png",
 ];
 
 function copy(from, to) {

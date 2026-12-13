@@ -110,20 +110,6 @@ const LABELS = { "latest-ai-news": "News", "tutorials-learning": "Tutorials", "a
   "videos": "Videos", "applied-ai-use-cases": "Use Cases", "research-spotlight": "Research" };
 
 
-// Returns this week's Monday date.
-function getMondayDate() {
-  const monday = new Date();
-  const daysSinceMonday = (monday.getDay() + 6) % 7;
-
-  monday.setDate(monday.getDate() - daysSinceMonday);
-
-  return monday.toLocaleDateString("en-US", {
-    month: "long",
-    day: "numeric",
-    year: "numeric"
-  });
-}
-
 // Builds the introduction and image collage.
 function heroHtml(d) {
   // Pick up to 3 items with pictures for the collage (different sections first).
@@ -138,7 +124,7 @@ function heroHtml(d) {
   }).join("");
   return '<header class="hero" id="top">' +
     '<div class="wrap"><div>' +
-      '<span class="eyebrow reveal"><span class="live"><span class="dot"></span>NEW</span>Weekly Edition · Week of ' + esc(getMondayDate()) + '</span>' +
+      '<span class="eyebrow reveal"><span class="live"><span class="dot"></span>NEW</span>Weekly Edition · Week of ' + esc(d.weekOf) + '</span>' +
       '<h1 class="reveal"><span class="grad">THE CIRCUIT</span></h1>' +
       '<p class="intro reveal">' + esc(d.intro) + '</p>' +
       '<div class="hero-ctas reveal">' +
