@@ -4,7 +4,7 @@
   "intro": "Your weekly digest of what matters in artificial intelligence: the news worth knowing, tutorials worth your time, tools worth trying, and real examples of AI being applied. Every link below was hand-picked by the Applied AI Lab team.",
   "weekOf": "Dec 14, 2026",
   "year": 2026,
-  "publishedAt": "2026-12-14T05:33:00.628Z",
+  "publishedAt": "2026-12-14T05:34:11.065Z",
   "spotlight": {
     "title": "Claude users’ biggest request is AI safety",
     "description": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
@@ -68,6 +68,21 @@
       "featured": false
     },
     {
+      "title": "NVIDIA's AI Just Made Game Physics Insanely Fast",
+      "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The paper is available here: https://zhoujingyu.com/nedo/ Try it out: https://zhoujingyu.com/nedo/?fullscreen WebGPU: https://x.com/scottstts/status/2130085353239261390 https://github.com/scottstts/NeDO-Web-Sim…",
+      "source": "Two Minute Papers (YouTube)",
+      "date": "Dec 10, 2026",
+      "type": "Video",
+      "section": "Videos",
+      "sectionId": "videos",
+      "url": "https://www.youtube.com/watch?v=BsfkD3cw1fU",
+      "image": "https://i.ytimg.com/vi/BsfkD3cw1fU/hqdefault.jpg",
+      "videoId": "BsfkD3cw1fU",
+      "published": "2026-12-10T09:22:15+00:00",
+      "contentType": "video",
+      "featured": false
+    },
+    {
       "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
       "description": "",
       "source": "Hugging Face Blog",
@@ -110,21 +125,6 @@
       "videoId": "",
       "published": "2026-12-09T19:14:53+00:00",
       "contentType": "tutorial",
-      "featured": false
-    },
-    {
-      "title": "This Free AI Just Made AI Subscriptions Look Ridiculous",
-      "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 Qwen 4 35B is available here: https://huggingface.co/Qwen/Qwen4-35B-A3B Sources: https://x.com/jurlycat/status/2129401253717533047 https://x.com/witcheer/status/2128798970592030934…",
-      "source": "Two Minute Papers (YouTube)",
-      "date": "Dec 8, 2026",
-      "type": "Video",
-      "section": "Videos",
-      "sectionId": "videos",
-      "url": "https://www.youtube.com/watch?v=9cAkSBXcPUk",
-      "image": "https://i.ytimg.com/vi/9cAkSBXcPUk/hqdefault.jpg",
-      "videoId": "9cAkSBXcPUk",
-      "published": "2026-12-08T14:23:44+00:00",
-      "contentType": "video",
       "featured": false
     },
     {
