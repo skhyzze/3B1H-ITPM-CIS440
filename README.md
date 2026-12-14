@@ -77,7 +77,6 @@ Crawlers read `robots.txt` from the host root. On a project site the file is ser
 - Set `SITE_URL` to the real public address.
 - Add `og:image` when a share image path is available.
 - Ask the Worker owner to allow the production domain and to set rate limits. The Worker source is not in this repo.
-- Replace the newsletter subscribe endpoint with an Apps Script URL that returns JSON and sends CORS headers. The current request uses `mode: 'no-cors'`, so the page cannot tell whether a signup succeeded.
 
 Placeholder copy, with the current file and line:
 
@@ -101,7 +100,7 @@ These accounts are personal or unnamed. Move them to lab-owned accounts before t
 | --- | --- | --- |
 | Site chatbot | Personal Cloudflare Workers hostname `tan-gurpinar.workers.dev` | `js/config.js` (`chatEndpoint`). `js/chatbot.js` reads it. |
 | Fellows, events, and outcomes feeds | This repo, `data/cms-*.json` | `js/fellowship.js`, `event.html`, and `studentoutcomes.html` |
-| Circuit subscribe form | Google Apps Script. The Google account is not named in the repo. | `js/config.js` (`newsletterSubscribeUrl`) |
+| Circuit subscribe form | Microsoft Form and the Power Automate flow "The Circuit Subscribe", both on the newsletter owner's QU account. The flow adds each new email to The Circuit Subscribers in SharePoint and skips emails already there. | `js/config.js` (`newsletterSubscribeFormUrl`) |
 | Circuit likes | Google Apps Script. The Google account is not named in the repo. | `js/config.js` (`newsletterLikesUrl`) |
 | Outcomes submission form | Quinnipiac SharePoint user `hjbugai_quinnipiac_edu` | `studentoutcomes.html` |
 | Microsoft Lists sync | The account that sends the `lab-content-sync` repository dispatch is not named. The workflow commits as `github-actions[bot]`. | `.github/workflows/lab-content-sync.yml` |
