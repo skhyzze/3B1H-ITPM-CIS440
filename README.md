@@ -71,7 +71,7 @@ Crawlers read `robots.txt` from the host root. On a project site the file is ser
 
 ### Before launch
 
-- Remove `noindex` on Fellowship (`fellowship.html`, next to the comment `remove when client copy is confirmed`) once the client copy is in.
+- Remove `noindex` on Fellowship (`fellowship.html`, under the comment about the robots tag) at launch.
 - Fill or remove the placeholders listed below. Add `data-show-unfinished` to `<html>` to preview them, and remove that attribute before publishing.
 - Turn on `showIndustryPartners` in `js/config.js` if Industry Partners should appear in the nav, and rebuild.
 - Set `SITE_URL` to the real public address.
@@ -80,7 +80,7 @@ Crawlers read `robots.txt` from the host root. On a project site the file is ser
 
 Placeholder copy, with the current file and line:
 
-- `fellowship.html` 52 hero lead; 54 Become a Fellow (the pathway section is hidden); 62, 64, 65 console lines for the hidden sections; 66 pending confirmation; 74 the about section; 125 and 140 candidate intro and caption; 144 and 160 eligibility and commitment cards; 169 pending note; 173 the skills section; 262 the pathway section.
+- `fellowship.html` 281 and 282, the sample fellow card's quote and project. They stay hidden, and the page script replaces the card with fellows from `data/cms-fellows.json`.
 - `industry.html` 71–76 collaboration descriptions; 82 the partners section; 104 the spotlight; 122–126 pathway descriptions; 132 the partner call to action.
 - `event.html` 68 design preview; 84 sample-listings note; 103 past-events message (remove when a real past event is added); 105 past sample card. Upcoming sample cards are built in the page script and stay hidden unless `data-show-unfinished` is set.
 - `index.html` 326 Computing Resources; 385 the public email and phone sentence; the contact frame caption that tells the team a photograph can replace the frame; image-slot labels in the hero, lab, community, and contact frames.
