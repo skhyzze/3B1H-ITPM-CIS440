@@ -4,7 +4,7 @@
   "intro": "Your weekly digest of what matters in artificial intelligence: the news worth knowing, tutorials worth your time, tools worth trying, and real examples of AI being applied. Every link below was hand-picked by the Applied AI Lab team.",
   "weekOf": "Dec 14, 2026",
   "year": 2026,
-  "publishedAt": "2026-12-14T05:30:11.760Z",
+  "publishedAt": "2026-12-14T05:33:00.628Z",
   "spotlight": {
     "title": "Claude users’ biggest request is AI safety",
     "description": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
@@ -80,21 +80,6 @@
       "videoId": "",
       "published": "2026-12-10T00:00:00+00:00",
       "contentType": "tutorial",
-      "featured": false
-    },
-    {
-      "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
-      "description": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9) datasette-llama-server is a brand new plugin for Datasette that uses a llama-server subprocess (from llama.cpp) to serve local models that can then be prompted through Datasette Agent. In this video I…",
-      "source": "Simon Willison's Weblog",
-      "date": "Dec 9, 2026",
-      "type": "Tool",
-      "section": "AI Tools",
-      "sectionId": "ai-tools",
-      "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
-      "image": "https://img.youtube.com/vi/_cUd4W6HMXI/maxresdefault.jpg",
-      "videoId": "",
-      "published": "2026-12-09T23:56:27+00:00",
-      "contentType": "tool",
       "featured": false
     },
     {
@@ -185,21 +170,6 @@
       "videoId": "",
       "published": "2026-11-17T11:00:00+00:00",
       "contentType": "tutorial",
-      "featured": false
-    },
-    {
-      "title": "AI Can Do Everything…Except This",
-      "description": "After finishing this song, it took me 3 months to gather the courage to stand in front of the camera to record it. Hope you Fellow Scholars enjoy it! Thank you so much for the amazing musicians for their help! - Vocals: Carolina Padrón - Drums: Federico Gucciardo - Bass: Phil Gonnand - Saxophone…",
-      "source": "Two Minute Papers (YouTube)",
-      "date": "Nov 14, 2026",
-      "type": "Video",
-      "section": "Videos",
-      "sectionId": "videos",
-      "url": "https://www.youtube.com/watch?v=x7iwI6WfWS0",
-      "image": "https://i.ytimg.com/vi/x7iwI6WfWS0/hqdefault.jpg",
-      "videoId": "x7iwI6WfWS0",
-      "published": "2026-11-14T08:40:55+00:00",
-      "contentType": "video",
       "featured": false
     }
   ],
