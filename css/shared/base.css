@@ -1005,7 +1005,7 @@ body.dark.page-fellowship p.section-kicker span{
   color: #ff8295 !important;
 }
 
-body.page-fellowship :is(.console-bar p, .console-line > span, .console-line small){
+body.page-fellowship :is(.console-line > span, .console-line small){
   color: #c0cfdb !important;
 }
 

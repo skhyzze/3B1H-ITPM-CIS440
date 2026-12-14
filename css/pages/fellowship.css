@@ -49,7 +49,6 @@ body.page-fellowship{ margin: 0; overflow-x: clip; background: var(--white); col
 .console-bar{ min-height: 48px; display: flex; align-items: center; gap: 8px; padding: 0 16px; border-bottom: 1px solid rgba(255,255,255,.14); }
 .console-bar > span{ width: 7px; height: 7px; border-radius: 50%; background: rgba(255,255,255,.35); }
 .console-bar > span:first-child{ background: var(--red); }
-.console-bar p{ margin: 0 0 0 auto; color: #8fa2b3; font: .72rem var(--mono); }
 .console-body{ padding: 12px 24px 24px; }
 .console-line{ display: grid; grid-template-columns: 34px minmax(0, 94px) minmax(0, 1fr); align-items: baseline; gap: 12px; width: 100%; min-width: 0; margin: 0; padding: 20px 16px; border: 0; border-bottom: 1px solid rgba(255,255,255,.1); background: transparent; color: inherit; text-align: left; }
 button.console-line{ position: relative; cursor: pointer; transition: background .22s ease; }
