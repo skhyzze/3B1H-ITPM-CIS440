@@ -4,7 +4,7 @@
   "intro": "Your weekly digest of what matters in artificial intelligence: the news worth knowing, tutorials worth your time, tools worth trying, and real examples of AI being applied. Every link below was hand-picked by the Applied AI Lab team.",
   "weekOf": "Dec 14, 2026",
   "year": 2026,
-  "publishedAt": "2026-12-14T05:26:43.865Z",
+  "publishedAt": "2026-12-14T05:30:11.760Z",
   "spotlight": {
     "title": "Claude users’ biggest request is AI safety",
     "description": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
@@ -155,6 +155,36 @@
       "videoId": "",
       "published": "2026-12-08T14:20:38+00:00",
       "contentType": "research",
+      "featured": false
+    },
+    {
+      "title": "Measuring and Reducing Catastrophic Forgetting When You Fine-Tune a Small LLM",
+      "description": "In this article, you will learn how to measure catastrophic forgetting when fine-tuning a small language model, and how to compare practical strategies for reducing...",
+      "source": "Machine Learning Mastery",
+      "date": "Dec 7, 2026",
+      "type": "Tutorial",
+      "section": "Tutorials & Learning",
+      "sectionId": "tutorials-learning",
+      "url": "https://machinelearningmastery.com/measuring-and-reducing-catastrophic-forgetting-when-you-fine-tune-a-small-llm/",
+      "image": "https://machinelearningmastery.com/wp-content/uploads/2026/12/mlm-measuring-and-reducing-catastrophic-forgetting-when-you-fine-tune-a-small-llm-feature.webp",
+      "videoId": "",
+      "published": "2026-12-07T15:15:00+00:00",
+      "contentType": "tutorial",
+      "featured": false
+    },
+    {
+      "title": "Gradient Boosting vs. Random Forest vs. Neural Networks: A 2026 Performance Benchmark",
+      "description": "In this article, you will learn how gradient boosting, random forest, neural networks, and tabular foundation models compare on accuracy, speed, and data requirements in...",
+      "source": "Machine Learning Mastery",
+      "date": "Nov 17, 2026",
+      "type": "Tutorial",
+      "section": "Tutorials & Learning",
+      "sectionId": "tutorials-learning",
+      "url": "https://machinelearningmastery.com/gradient-boosting-vs-random-forest-vs-neural-networks-a-2026-performance-benchmark/",
+      "image": "https://machinelearningmastery.com/wp-content/uploads/2026/11/mlm_gradient-boosting_random_forest_neural_networks_feature_2026_benchmark.png",
+      "videoId": "",
+      "published": "2026-11-17T11:00:00+00:00",
+      "contentType": "tutorial",
       "featured": false
     },
     {
