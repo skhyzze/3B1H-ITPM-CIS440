@@ -98,7 +98,6 @@ function itemAttrs(item, index) {
 
 // ---- 3c. Saved reading list (remembered in this browser only) -----------
 const SAVE_KEY = "appliedAIBrief.saved";
-const SUBSCRIBED_KEY = "circuit.subscribed";
 let saved = new Set();
 try { saved = new Set(JSON.parse(localStorage.getItem(SAVE_KEY) || "[]")); } catch (e) { saved = new Set(); }
 // Remembers saved links in this browser.
@@ -463,17 +462,18 @@ function sectionHtml(section, list) {
     layout(list, section) + '</div></section>';
 }
 
-// Builds the signup preview; emails are not saved.
+// The button opens the Microsoft subscribe form. A Power Automate flow saves
+// each email to The Circuit Subscribers in SharePoint.
+const SUBSCRIBE_FORM_URL = (window.LAB_CONFIG && window.LAB_CONFIG.newsletterSubscribeFormUrl) ||
+  "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=WJhACftp6U2YeZDbIrUur_rnv0Hqf2lOkhsRjke2L8JUNEtLWjE1NE9KMk5IWUM0NFYzNUlaQldVQS4u";
+
 function subscribeHtml(d) {
   return '<section class="subscribe" id="subscribe"><div class="wrap"><div class="sub-card reveal">' +
     '<div><span class="tag">' + icon("sparkle", 14) + ' NEW</span>' +
     '<h2>Subscribe to the ' + esc(d.lab) + ' Newsletter</h2>' +
     '<p>Get The Circuit in your inbox every week: one spotlight, the best of the rest, zero noise.</p></div>' +
-    '<div><form class="sub-form" id="sub-form"><input type="email" placeholder="you@university.edu" aria-label="Email address" required>' +
-    '<input type="text" name="company" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden">' +
-    '<button type="submit">Notify me</button></form>' +
-    '<div class="sub-note" id="sub-note"></div>' +
-    '<div class="sub-note">We only use your email to send The Circuit. Unsubscribe anytime.</div></div>' +
+    '<div><a class="sub-cta" href="' + safeUrl(SUBSCRIBE_FORM_URL) + '" target="_blank" rel="noopener noreferrer">Subscribe to The Circuit <span aria-hidden="true">↗</span></a>' +
+    '<div class="sub-note">Opens a short form. We only use your email to send The Circuit. Unsubscribe anytime.</div></div>' +
     '</div></div></section>';
 }
 
@@ -673,46 +673,6 @@ function wireUp() {
   onScroll();
   const search = document.getElementById("search");
   if (search) search.addEventListener("input", function () { filterState.query = search.value; applyFilters(); });
-  const form = document.getElementById("sub-form");
-  form.addEventListener("submit", async function (e) {
-    e.preventDefault();
-
-    const input = form.querySelector('input[type="email"]');
-    const button = form.querySelector('button[type="submit"]');
-    const note = document.getElementById("sub-note");
-    const trap = form.querySelector('input[name="company"]');
-    if (trap && trap.value) return;
-
-    const email = input.value.trim().toLowerCase();
-    let sentFor = "";
-    try { sentFor = localStorage.getItem(SUBSCRIBED_KEY) || ""; } catch (err) { sentFor = ""; }
-    if (sentFor === email) {
-      note.textContent = "This browser already sent a request for that address. Enter a different email to add someone else.";
-      return;
-    }
-
-    button.disabled = true;
-    note.textContent = "Sending…";
-
-    try {
-      await fetchWithTimeout(
-        (window.LAB_CONFIG && window.LAB_CONFIG.newsletterSubscribeUrl) || "https://script.google.com/macros/s/AKfycbyx00UsgASEw0tnGsR0At-JDQrG4a5fGHihSKIANXiyLZu7nufCU8CuhiEYdcVjLPrGSg/exec",
-        {
-          method: "POST",
-          mode: "no-cors",
-          body: new URLSearchParams({ email: email })
-        },
-        8000
-      );
-      note.textContent = "Request sent. This page can't confirm the signup, so check your inbox for The Circuit.";
-      form.reset();
-      try { localStorage.setItem(SUBSCRIBED_KEY, email); } catch (err) { /* private mode */ }
-    } catch (error) {
-      note.textContent = "Could not send. Please try again.";
-    } finally {
-      button.disabled = false;
-    }
-  });
 }
 
 const LIKES_URL = (window.LAB_CONFIG && window.LAB_CONFIG.newsletterLikesUrl) || "https://script.google.com/macros/s/AKfycbzAKsbaQZBCjk2Nvy41X4u76dRuA36ayQN5ZEl5NDW-0K_3rMHmaBNNqFPy4SYAdeq4sA/exec";

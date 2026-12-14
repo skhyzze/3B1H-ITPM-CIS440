@@ -1197,6 +1197,30 @@ body.page-ai-brief #subscribe .sub-form button:hover{
   background: #801525 !important;
 }
 
+body.page-ai-brief #subscribe .sub-cta{
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #A11B2E !important;
+  color: #fff !important;
+  border-radius: 12px;
+  padding: 14px 22px;
+  font-weight: 700;
+  font-size: 15px;
+  text-decoration: none !important;
+  white-space: nowrap;
+  transition: background-color 0.2s ease;
+}
+
+body.page-ai-brief #subscribe .sub-cta:hover{
+  background: #801525 !important;
+}
+
+body.page-ai-brief #subscribe .sub-cta:focus-visible{
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
+
 body.page-ai-brief #subscribe .sub-note{
   color: #d4dfe7;
   font-size: 12px;
@@ -1234,7 +1258,8 @@ body.page-ai-brief #subscribe .sub-note{
 
 @media (prefers-reduced-motion: reduce) {
   body.page-ai-brief #research-spotlight .paper,
-  body.page-ai-brief #subscribe .sub-form button{
+  body.page-ai-brief #subscribe .sub-form button,
+  body.page-ai-brief #subscribe .sub-cta{
     transition: none;
   }
 }
