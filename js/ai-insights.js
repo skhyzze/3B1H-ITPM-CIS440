@@ -886,18 +886,6 @@ document.addEventListener("click", function (event) {
   });
 });
 
-/*
- * LOCAL CONTENT TEST — not connected to SharePoint yet.
- *
- * Reads ai_brief/sharepoint-content.json and keeps Published entries.
- * Converts SharePoint column names into the format our article cards use.
- * Adds these test entries alongside the issue published from the review desk.
- * Builds the page before setting up the Learning carousel counter.
- *
- * If the file cannot load, the published issue still displays.
- * Later, an approved SharePoint connection will supply the real content.
- */
-
 // Shown when data/newsletter.json cannot be loaded.
 function renderLoadError() {
   const app = document.getElementById("app");
@@ -926,59 +914,7 @@ async function loadPublishedIssue() {
     return;
   }
 
-  let newsletter = issue;
-
-  try {
-    const response = await fetch("./ai_brief/sharepoint-content.json", {
-      cache: "no-store"
-    });
-
-    if (!response.ok) throw new Error("Could not load the content file.");
-
-    const rows = await response.json();
-    if (!Array.isArray(rows)) throw new Error("The local content file must contain a list.");
-
-    const subtopics = {
-      "Industry News": "industry",
-      "Ethics & Governance": "ethics",
-      "Machine Learning": "machine-learning",
-      "AI Agents": "agents"
-    };
-
-    const testItems = rows
-      .filter(row => row.Status === "Published")
-      .map(function (row) {
-        const section = issue.sections.find(
-          section => section.name === row.Section
-        );
-
-        if (!section) return null;
-
-        return {
-          title: row.Title,
-          description: row.Description || "",
-          source: row.Source || "Applied AI Lab",
-          date: row.PublishDate || "",
-          type: row.ResourceType === "Article" ? "News" : row.ResourceType,
-          section: section.name,
-          sectionId: section.id,
-          subtopic: subtopics[row.Subtopic] || "industry",
-          url: row.ResourceLink,
-          image: row.ImageLink || "",
-          videoId: ""
-        };
-      })
-      .filter(Boolean);
-
-    newsletter = {
-      ...issue,
-      items: [...issue.items, ...testItems]
-    };
-  } catch (error) {
-    console.warn("Using existing newsletter content:", error);
-  }
-
-  render(newsletter);
+  render(issue);
 
   const learningTrack = document.querySelector("#learning-track");
   const learningStatus = document.querySelector(".learning-status");
