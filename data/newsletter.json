@@ -4,7 +4,7 @@
   "intro": "Your weekly digest of what matters in artificial intelligence: the news worth knowing, tutorials worth your time, tools worth trying, and real examples of AI being applied. Every link below was hand-picked by the Applied AI Lab team.",
   "weekOf": "Dec 14, 2026",
   "year": 2026,
-  "publishedAt": "2026-12-14T05:34:11.065Z",
+  "publishedAt": "2026-12-14T05:35:08.580Z",
   "spotlight": {
     "title": "Claude users’ biggest request is AI safety",
     "description": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
@@ -22,6 +22,21 @@
     "subtopic": "ethics"
   },
   "items": [
+    {
+      "title": "What Is AI’s Dark Genie Problem? When AI Does Exactly What You Ask",
+      "description": "Learn more about AI Alignment here → https://ibm.biz/~JGXiYhY5o What if AI does exactly what you ask, but gets it wrong? Jeff Crume explains AI’s Dark Genie Problem through alignment, goal maximization, sandboxing, and agent security. Learn why powerful AI agents need containment, monitoring…",
+      "source": "IBM Technology (YouTube)",
+      "date": "Dec 13, 2026",
+      "type": "Video",
+      "section": "Videos",
+      "sectionId": "videos",
+      "url": "https://www.youtube.com/watch?v=8CGOcXDFyls",
+      "image": "https://i.ytimg.com/vi/8CGOcXDFyls/hqdefault.jpg",
+      "videoId": "8CGOcXDFyls",
+      "published": "2026-12-13T12:00:04+00:00",
+      "contentType": "video",
+      "featured": false
+    },
     {
       "title": "Why dim software factories are the way forward",
       "description": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a…",
@@ -50,6 +65,21 @@
       "videoId": "",
       "published": "2026-12-11T17:00:02+00:00",
       "contentType": "research",
+      "featured": false
+    },
+    {
+      "title": "16 ants on a circle",
+      "description": "Part of a series of monthly puzzlers: https://momath.org/mindbenders/",
+      "source": "3Blue1Brown (YouTube)",
+      "date": "Dec 11, 2026",
+      "type": "Video",
+      "section": "Videos",
+      "sectionId": "videos",
+      "url": "https://www.youtube.com/shorts/FRxrnyYaNuc",
+      "image": "https://i.ytimg.com/vi/FRxrnyYaNuc/hqdefault.jpg",
+      "videoId": "FRxrnyYaNuc",
+      "published": "2026-12-11T14:39:45+00:00",
+      "contentType": "video",
       "featured": false
     },
     {
